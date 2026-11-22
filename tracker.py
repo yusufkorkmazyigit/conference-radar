@@ -89,6 +89,8 @@ WIKICFP_CATEGORIES = [
     "computer vision", "robotics", "data science", "data mining",
     "remote sensing", "satellite", "space", "aerospace",
     "evolutionary computation", "swarm intelligence",
+    "quantum computing", "quantum information", "quantum machine learning",
+    "quantum software", "quantum",
 ]
 WIKICFP_BASES = ("http://www.wikicfp.com", "https://www.wikicfp.com")
 
@@ -98,6 +100,7 @@ FLAGSHIP_FALLBACK = {
     "neurips", "nips", "icml", "iclr", "cvpr", "iccv", "eccv", "aaai",
     "ijcai", "acl", "emnlp", "naacl", "kdd", "icra", "iros", "rss", "corl",
     "miccai", "gecco",
+    "qip", "tqc", "qce", "qcrypt",   # kuantum: QIP, TQC, IEEE Quantum Week, QCrypt
 }
 
 # Başlık / tam ad / not içinde aranacak yayıncı işaretleri (sezgisel).
