@@ -7,27 +7,27 @@
     },
     "aaip-2027": {
       "first_seen": "2026-11-23",
-      "last_seen": "2026-11-26",
+      "last_seen": "2026-11-30",
       "title": "AAIP 2027"
     },
     "aame-2027": {
       "first_seen": "2026-11-11",
-      "last_seen": "2026-11-26",
+      "last_seen": "2026-11-30",
       "title": "AAME 2027"
     },
     "aameei-2027": {
       "first_seen": "2026-11-19",
-      "last_seen": "2026-11-26",
+      "last_seen": "2026-11-30",
       "title": "AAME--EI 2027"
     },
     "acl-2027": {
       "first_seen": "2026-11-11",
-      "last_seen": "2026-11-26",
+      "last_seen": "2026-11-30",
       "title": "ACL 2027"
     },
     "acmicbct-2027": {
       "first_seen": "2026-11-23",
-      "last_seen": "2026-11-26",
+      "last_seen": "2026-11-30",
       "title": "ACM ICBCT 2027"
     },
     "acmiciit-2027": {
@@ -92,32 +92,32 @@
     },
     "bis-2027": {
       "first_seen": "2026-11-12",
-      "last_seen": "2026-11-26",
+      "last_seen": "2026-11-30",
       "title": "BIS 2027"
     },
     "ccciot-2027": {
       "first_seen": "2026-11-19",
-      "last_seen": "2026-11-26",
+      "last_seen": "2026-11-30",
       "title": "CCCIoT 2027"
     },
     "cec-2027": {
       "first_seen": "2026-11-19",
-      "last_seen": "2026-11-26",
+      "last_seen": "2026-11-30",
       "title": "CEC 2027"
     },
     "cibda-2027": {
       "first_seen": "2026-11-16",
-      "last_seen": "2026-11-26",
+      "last_seen": "2026-11-30",
       "title": "CIBDA 2027"
     },
     "cir-2026": {
       "first_seen": "2026-11-12",
-      "last_seen": "2026-11-16",
+      "last_seen": "2026-11-30",
       "title": "CIR 2026"
     },
     "coling-2027": {
       "first_seen": "2026-11-16",
-      "last_seen": "2026-11-26",
+      "last_seen": "2026-11-30",
       "title": "COLING 2027"
     },
     "cpal-2027": {
@@ -147,7 +147,7 @@
     },
     "eecr-2027": {
       "first_seen": "2026-11-23",
-      "last_seen": "2026-11-26",
+      "last_seen": "2026-11-30",
       "title": "EECR 2027"
     },
     "eiscopusacai-2026": {
@@ -167,12 +167,12 @@
     },
     "eswc-2027": {
       "first_seen": "2026-11-11",
-      "last_seen": "2026-11-26",
+      "last_seen": "2026-11-30",
       "title": "ESWC 2027"
     },
     "faiml-2027": {
       "first_seen": "2026-11-23",
-      "last_seen": "2026-11-26",
+      "last_seen": "2026-11-30",
       "title": "FAIML 2027"
     },
     "fcceei-2027": {
@@ -182,12 +182,17 @@
     },
     "gecco-2027": {
       "first_seen": "2026-11-23",
-      "last_seen": "2026-11-26",
+      "last_seen": "2026-11-30",
       "title": "GECCO 2027"
+    },
+    "hiij-2026": {
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-11-30",
+      "title": "HIIJ 2026"
     },
     "icadis-2027": {
       "first_seen": "2026-11-23",
-      "last_seen": "2026-11-26",
+      "last_seen": "2026-11-30",
       "title": "ICADIS 2027"
     },
     "icaei-2026": {
@@ -202,7 +207,7 @@
     },
     "icaps-2027": {
       "first_seen": "2026-11-11",
-      "last_seen": "2026-11-26",
+      "last_seen": "2026-11-30",
       "title": "ICAPS 2027"
     },
     "iccae-2027": {
@@ -217,8 +222,13 @@
     },
     "icceeei-2027": {
       "first_seen": "2026-11-16",
-      "last_seen": "2026-11-26",
+      "last_seen": "2026-11-30",
       "title": "ICCEE--EI 2027"
+    },
+    "iccgv-2027": {
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-11-30",
+      "title": "ICCGV 2027"
     },
     "iccrd-2027": {
       "first_seen": "2026-11-16",
@@ -227,7 +237,7 @@
     },
     "icdma-2027": {
       "first_seen": "2026-11-26",
-      "last_seen": "2026-11-26",
+      "last_seen": "2026-11-30",
       "title": "ICDMA 2027"
     },
     "icictei-2027": {
@@ -237,27 +247,32 @@
     },
     "iciea-2027": {
       "first_seen": "2026-11-11",
-      "last_seen": "2026-11-12",
+      "last_seen": "2026-11-30",
       "title": "ICIEA 2027"
+    },
+    "icigp-2027": {
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-11-30",
+      "title": "ICIGP 2027"
     },
     "icladis-2027": {
       "first_seen": "2026-11-11",
-      "last_seen": "2026-11-26",
+      "last_seen": "2026-11-30",
       "title": "ICLADIS 2027"
     },
     "icmerr-2027": {
       "first_seen": "2026-11-19",
-      "last_seen": "2026-11-26",
+      "last_seen": "2026-11-30",
       "title": "ICMERR 2027"
     },
     "icmimt-2027": {
       "first_seen": "2026-11-19",
-      "last_seen": "2026-11-26",
+      "last_seen": "2026-11-30",
       "title": "ICMIMT 2027"
     },
     "icml-2027": {
       "first_seen": "2026-11-16",
-      "last_seen": "2026-11-26",
+      "last_seen": "2026-11-30",
       "title": "ICML 2027"
     },
     "icmlcei-2027": {
@@ -272,7 +287,7 @@
     },
     "icmva-2027": {
       "first_seen": "2026-11-19",
-      "last_seen": "2026-11-26",
+      "last_seen": "2026-11-30",
       "title": "ICMVA 2027"
     },
     "icnlp-2027": {
@@ -282,12 +297,12 @@
     },
     "icrca-2027": {
       "first_seen": "2026-11-23",
-      "last_seen": "2026-11-23",
+      "last_seen": "2026-11-30",
       "title": "ICRCA 2027"
     },
     "icric-2027": {
       "first_seen": "2026-11-26",
-      "last_seen": "2026-11-26",
+      "last_seen": "2026-11-30",
       "title": "ICRIC 2027"
     },
     "icrmv-2027": {
@@ -312,12 +327,17 @@
     },
     "ieeecsecs-2027": {
       "first_seen": "2026-11-11",
-      "last_seen": "2026-11-26",
+      "last_seen": "2026-11-30",
       "title": "IEEE-CSECS 2027"
+    },
+    "ieeeicara-2027": {
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-11-30",
+      "title": "IEEE ICARA 2027"
     },
     "ieeeicbda-2027": {
       "first_seen": "2026-11-23",
-      "last_seen": "2026-11-26",
+      "last_seen": "2026-11-30",
       "title": "IEEE ICBDA 2027"
     },
     "ieeeicccbda-2027": {
@@ -325,9 +345,14 @@
       "last_seen": "2026-11-23",
       "title": "IEEE ICCCBDA 2027"
     },
+    "ieeeiccre-2027": {
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-11-30",
+      "title": "IEEE ICCRE 2027"
+    },
     "ieeeicigp-2027": {
       "first_seen": "2026-11-12",
-      "last_seen": "2026-11-26",
+      "last_seen": "2026-11-30",
       "title": "IEEE ICIGP 2027"
     },
     "ieeeicmre-2027": {
@@ -347,33 +372,63 @@
     },
     "ieeemlnlp-2026": {
       "first_seen": "2026-11-23",
-      "last_seen": "2026-11-26",
+      "last_seen": "2026-11-30",
       "title": "IEEE-MLNLP 2026"
     },
     "ifacincomsimca-2027": {
       "first_seen": "2026-11-23",
-      "last_seen": "2026-11-23",
+      "last_seen": "2026-11-30",
       "title": "IFAC INCOM SIMCA 2027"
     },
     "ijbb-2026": {
       "first_seen": "2026-11-23",
-      "last_seen": "2026-11-26",
+      "last_seen": "2026-11-30",
       "title": "IJBB 2026"
     },
     "ijcai-2027": {
       "first_seen": "2026-11-11",
-      "last_seen": "2026-11-26",
+      "last_seen": "2026-11-30",
       "title": "IJCAI 2027"
+    },
+    "ijcga-2026": {
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-11-30",
+      "title": "IJCGA 2026"
+    },
+    "ijcsitce-2026": {
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-11-30",
+      "title": "IJCSITCE 2026"
+    },
+    "ijcsity-2026": {
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-11-30",
+      "title": "IJCSITY 2026"
     },
     "ijfcst-2026": {
       "first_seen": "2026-11-26",
-      "last_seen": "2026-11-26",
+      "last_seen": "2026-11-30",
       "title": "IJFCST 2026"
     },
     "ijmnct-2026": {
       "first_seen": "2026-11-23",
-      "last_seen": "2026-11-26",
+      "last_seen": "2026-11-30",
       "title": "IJMNCT 2026"
+    },
+    "ijsc-2026": {
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-11-30",
+      "title": "IJSC 2026"
+    },
+    "iju-2026": {
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-11-30",
+      "title": "IJU 2026"
+    },
+    "ijwest-2026": {
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-11-30",
+      "title": "IJWesT 2026"
     },
     "imiss-2027": {
       "first_seen": "2026-11-11",
@@ -397,12 +452,17 @@
     },
     "isc-2027": {
       "first_seen": "2026-11-23",
-      "last_seen": "2026-11-26",
+      "last_seen": "2026-11-30",
       "title": "ISC 2027"
+    },
+    "isip-2027": {
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-11-30",
+      "title": "ISIP 2027"
     },
     "ismb-2027": {
       "first_seen": "2026-11-16",
-      "last_seen": "2026-11-26",
+      "last_seen": "2026-11-30",
       "title": "ISMB 2027"
     },
     "israsc-2026": {
@@ -422,12 +482,17 @@
     },
     "lcsai-2026": {
       "first_seen": "2026-11-11",
-      "last_seen": "2026-11-26",
+      "last_seen": "2026-11-30",
       "title": "LCSAI 2026"
+    },
+    "mdm-2027": {
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-11-30",
+      "title": "MDM 2027"
     },
     "mereei-2027": {
       "first_seen": "2026-11-23",
-      "last_seen": "2026-11-23",
+      "last_seen": "2026-11-30",
       "title": "MERE--EI 2027"
     },
     "mlcc-2027": {
@@ -437,12 +502,12 @@
     },
     "mlsc-2027": {
       "first_seen": "2026-11-19",
-      "last_seen": "2026-11-26",
+      "last_seen": "2026-11-30",
       "title": "MLSC 2027"
     },
     "mva-2027": {
       "first_seen": "2026-11-23",
-      "last_seen": "2026-11-26",
+      "last_seen": "2026-11-30",
       "title": "MVA 2027"
     },
     "nldml-2027": {
@@ -457,7 +522,7 @@
     },
     "pods-2027": {
       "first_seen": "2026-11-11",
-      "last_seen": "2026-11-26",
+      "last_seen": "2026-11-30",
       "title": "PODS 2027"
     },
     "prcvip-2026": {
@@ -467,7 +532,7 @@
     },
     "qcsa-2027": {
       "first_seen": "2026-11-26",
-      "last_seen": "2026-11-26",
+      "last_seen": "2026-11-30",
       "title": "QCSA 2027"
     },
     "rss-2027": {
@@ -487,27 +552,37 @@
     },
     "saim-2027": {
       "first_seen": "2026-11-26",
-      "last_seen": "2026-11-26",
+      "last_seen": "2026-11-30",
       "title": "SAIM 2027"
+    },
+    "scia-2027": {
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-11-30",
+      "title": "SCIA 2027"
     },
     "scsnai-2027": {
       "first_seen": "2026-11-23",
-      "last_seen": "2026-11-26",
+      "last_seen": "2026-11-30",
       "title": "SCSN-AI 2027"
     },
     "sigir-2027": {
       "first_seen": "2026-11-16",
-      "last_seen": "2026-11-26",
+      "last_seen": "2026-11-30",
       "title": "SIGIR 2027"
+    },
+    "spiecvippr-2027": {
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-11-30",
+      "title": "SPIE-CVIPPR 2027"
     },
     "spieiccgv-2027": {
       "first_seen": "2026-11-16",
-      "last_seen": "2026-11-26",
+      "last_seen": "2026-11-30",
       "title": "SPIE ICCGV 2027"
     },
     "spieicdip-2027": {
       "first_seen": "2026-11-19",
-      "last_seen": "2026-11-26",
+      "last_seen": "2026-11-30",
       "title": "SPIE ICDIP 2027"
     },
     "spieipmv-2027": {
@@ -517,32 +592,32 @@
     },
     "spieivsp-2027": {
       "first_seen": "2026-11-23",
-      "last_seen": "2026-11-26",
+      "last_seen": "2026-11-30",
       "title": "SPIE IVSP 2027"
     },
     "spiespra-2027": {
       "first_seen": "2026-11-12",
-      "last_seen": "2026-11-26",
+      "last_seen": "2026-11-30",
       "title": "SPIE SPRA 2027"
     },
     "springericiea-2027": {
       "first_seen": "2026-11-12",
-      "last_seen": "2026-11-12",
+      "last_seen": "2026-11-30",
       "title": "Springer ICIEA 2027"
     },
     "springericmt-2027": {
       "first_seen": "2026-11-23",
-      "last_seen": "2026-11-26",
+      "last_seen": "2026-11-30",
       "title": "Springer ICMT 2027"
     },
     "ssip-2027": {
       "first_seen": "2026-11-23",
-      "last_seen": "2026-11-26",
+      "last_seen": "2026-11-30",
       "title": "SSIP 2027"
     },
     "svc-2027": {
       "first_seen": "2026-11-23",
-      "last_seen": "2026-11-26",
+      "last_seen": "2026-11-30",
       "title": "SVC 2027"
     },
     "tcs-2027": {
@@ -557,7 +632,7 @@
     },
     "vldb-2027": {
       "first_seen": "2026-11-11",
-      "last_seen": "2026-11-26",
+      "last_seen": "2026-11-30",
       "title": "VLDB 2027"
     },
     "vuir-2026": {
@@ -566,5 +641,5 @@
       "title": "VUIR 2026"
     }
   },
-  "last_run": "2026-11-26T16:23:36+00:00"
+  "last_run": "2026-11-30T18:21:43+00:00"
 }
