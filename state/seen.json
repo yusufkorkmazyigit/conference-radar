@@ -7,7 +7,7 @@
     },
     "aaip-2027": {
       "first_seen": "2026-11-23",
-      "last_seen": "2026-12-07",
+      "last_seen": "2026-12-10",
       "title": "AAIP 2027"
     },
     "aame-2027": {
@@ -22,7 +22,7 @@
     },
     "acl-2027": {
       "first_seen": "2026-11-11",
-      "last_seen": "2026-12-07",
+      "last_seen": "2026-12-10",
       "title": "ACL 2027"
     },
     "acmicbct-2027": {
@@ -42,7 +42,7 @@
     },
     "aias-2027": {
       "first_seen": "2026-11-26",
-      "last_seen": "2026-11-26",
+      "last_seen": "2026-12-10",
       "title": "AIAS 2027"
     },
     "aidaa-2026": {
@@ -97,7 +97,7 @@
     },
     "bdee-2027": {
       "first_seen": "2026-12-07",
-      "last_seen": "2026-12-07",
+      "last_seen": "2026-12-10",
       "title": "BDEE 2027"
     },
     "bioimaging-2027": {
@@ -107,7 +107,7 @@
     },
     "bis-2027": {
       "first_seen": "2026-11-12",
-      "last_seen": "2026-12-07",
+      "last_seen": "2026-12-10",
       "title": "BIS 2027"
     },
     "caic-2027": {
@@ -122,17 +122,17 @@
     },
     "cec-2027": {
       "first_seen": "2026-11-19",
-      "last_seen": "2026-12-07",
+      "last_seen": "2026-12-10",
       "title": "CEC 2027"
     },
     "chase-2027": {
       "first_seen": "2026-12-07",
-      "last_seen": "2026-12-07",
+      "last_seen": "2026-12-10",
       "title": "CHASE 2027"
     },
     "cibda-2027": {
       "first_seen": "2026-11-16",
-      "last_seen": "2026-12-07",
+      "last_seen": "2026-12-10",
       "title": "CIBDA 2027"
     },
     "cir-2026": {
@@ -142,12 +142,12 @@
     },
     "coling-2027": {
       "first_seen": "2026-11-16",
-      "last_seen": "2026-12-07",
+      "last_seen": "2026-12-10",
       "title": "COLING 2027"
     },
     "colt-2027": {
       "first_seen": "2026-12-04",
-      "last_seen": "2026-12-07",
+      "last_seen": "2026-12-10",
       "title": "COLT 2027"
     },
     "cpal-2027": {
@@ -202,7 +202,7 @@
     },
     "escim-2027": {
       "first_seen": "2026-12-07",
-      "last_seen": "2026-12-07",
+      "last_seen": "2026-12-10",
       "title": "ESCIM 2027"
     },
     "eswc-2027": {
@@ -212,7 +212,7 @@
     },
     "explora-2027": {
       "first_seen": "2026-12-04",
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-10",
       "title": "EXPLORA 2027"
     },
     "faiml-2027": {
@@ -227,17 +227,17 @@
     },
     "ftc-2027": {
       "first_seen": "2026-12-04",
-      "last_seen": "2026-12-07",
+      "last_seen": "2026-12-10",
       "title": "FTC 2027"
     },
     "gecco-2027": {
       "first_seen": "2026-11-23",
-      "last_seen": "2026-12-07",
+      "last_seen": "2026-12-10",
       "title": "GECCO 2027"
     },
     "gistam-2027": {
       "first_seen": "2026-12-04",
-      "last_seen": "2026-12-07",
+      "last_seen": "2026-12-10",
       "title": "GISTAM 2027"
     },
     "hiij-2026": {
@@ -247,12 +247,12 @@
     },
     "hpcqc-2027": {
       "first_seen": "2026-12-07",
-      "last_seen": "2026-12-07",
+      "last_seen": "2026-12-10",
       "title": "HPC+QC 2027"
     },
     "icadis-2027": {
       "first_seen": "2026-11-23",
-      "last_seen": "2026-12-07",
+      "last_seen": "2026-12-10",
       "title": "ICADIS 2027"
     },
     "icaei-2026": {
@@ -267,7 +267,7 @@
     },
     "icaisc-2027": {
       "first_seen": "2026-12-07",
-      "last_seen": "2026-12-07",
+      "last_seen": "2026-12-10",
       "title": "ICAISC 2027"
     },
     "icaps-2027": {
@@ -332,7 +332,7 @@
     },
     "icladis-2027": {
       "first_seen": "2026-11-11",
-      "last_seen": "2026-12-07",
+      "last_seen": "2026-12-10",
       "title": "ICLADIS 2027"
     },
     "icmerr-2027": {
@@ -347,7 +347,7 @@
     },
     "icml-2027": {
       "first_seen": "2026-11-16",
-      "last_seen": "2026-12-07",
+      "last_seen": "2026-12-10",
       "title": "ICML 2027"
     },
     "icmlcei-2027": {
@@ -362,7 +362,7 @@
     },
     "icmva-2027": {
       "first_seen": "2026-11-19",
-      "last_seen": "2026-12-07",
+      "last_seen": "2026-12-10",
       "title": "ICMVA 2027"
     },
     "icnlp-2027": {
@@ -382,7 +382,7 @@
     },
     "icrmv-2027": {
       "first_seen": "2026-11-11",
-      "last_seen": "2026-11-23",
+      "last_seen": "2026-12-10",
       "title": "ICRMV 2027"
     },
     "icrmvei-2027": {
@@ -402,7 +402,7 @@
     },
     "ieeecsecs-2027": {
       "first_seen": "2026-11-11",
-      "last_seen": "2026-12-07",
+      "last_seen": "2026-12-10",
       "title": "IEEE-CSECS 2027"
     },
     "ieeeicaid-2027": {
@@ -467,7 +467,7 @@
     },
     "ijcai-2027": {
       "first_seen": "2026-11-11",
-      "last_seen": "2026-12-07",
+      "last_seen": "2026-12-10",
       "title": "IJCAI 2027"
     },
     "ijcga-2026": {
@@ -477,7 +477,7 @@
     },
     "ijcnn-2027": {
       "first_seen": "2026-12-04",
-      "last_seen": "2026-12-07",
+      "last_seen": "2026-12-10",
       "title": "IJCNN 2027"
     },
     "ijcsitce-2026": {
@@ -527,7 +527,7 @@
     },
     "improve-2027": {
       "first_seen": "2026-12-04",
-      "last_seen": "2026-12-07",
+      "last_seen": "2026-12-10",
       "title": "IMPROVE 2027"
     },
     "intellisys-2027": {
@@ -547,12 +547,12 @@
     },
     "isbdas-2027": {
       "first_seen": "2026-12-07",
-      "last_seen": "2026-12-07",
+      "last_seen": "2026-12-10",
       "title": "ISBDAS 2027"
     },
     "isc-2027": {
       "first_seen": "2026-11-23",
-      "last_seen": "2026-12-07",
+      "last_seen": "2026-12-10",
       "title": "ISC 2027"
     },
     "isip-2027": {
@@ -562,7 +562,7 @@
     },
     "ismb-2027": {
       "first_seen": "2026-11-16",
-      "last_seen": "2026-12-07",
+      "last_seen": "2026-12-10",
       "title": "ISMB 2027"
     },
     "israsc-2026": {
@@ -582,12 +582,12 @@
     },
     "lcsai-2026": {
       "first_seen": "2026-11-11",
-      "last_seen": "2026-12-07",
+      "last_seen": "2026-12-10",
       "title": "LCSAI 2026"
     },
     "mdm-2027": {
       "first_seen": "2026-11-30",
-      "last_seen": "2026-12-07",
+      "last_seen": "2026-12-10",
       "title": "MDM 2027"
     },
     "mereei-2027": {
@@ -607,7 +607,7 @@
     },
     "mva-2027": {
       "first_seen": "2026-11-23",
-      "last_seen": "2026-12-07",
+      "last_seen": "2026-12-10",
       "title": "MVA 2027"
     },
     "nldml-2027": {
@@ -667,7 +667,7 @@
     },
     "scia-2027": {
       "first_seen": "2026-11-30",
-      "last_seen": "2026-12-07",
+      "last_seen": "2026-12-10",
       "title": "SCIA 2027"
     },
     "scsnai-2027": {
@@ -677,17 +677,17 @@
     },
     "sigir-2027": {
       "first_seen": "2026-11-16",
-      "last_seen": "2026-12-07",
+      "last_seen": "2026-12-10",
       "title": "SIGIR 2027"
     },
     "spiecvippr-2027": {
       "first_seen": "2026-11-30",
-      "last_seen": "2026-12-07",
+      "last_seen": "2026-12-10",
       "title": "SPIE-CVIPPR 2027"
     },
     "spiecvit-2027": {
       "first_seen": "2026-12-04",
-      "last_seen": "2026-12-07",
+      "last_seen": "2026-12-10",
       "title": "SPIE CVIT 2027"
     },
     "spieicccv-2027": {
@@ -702,7 +702,7 @@
     },
     "spieicdip-2027": {
       "first_seen": "2026-11-19",
-      "last_seen": "2026-12-07",
+      "last_seen": "2026-12-10",
       "title": "SPIE ICDIP 2027"
     },
     "spieipmv-2027": {
@@ -742,7 +742,7 @@
     },
     "ssip-2027": {
       "first_seen": "2026-11-23",
-      "last_seen": "2026-12-07",
+      "last_seen": "2026-12-10",
       "title": "SSIP 2027"
     },
     "svc-2027": {
@@ -752,12 +752,12 @@
     },
     "tcs-2027": {
       "first_seen": "2026-11-23",
-      "last_seen": "2026-11-26",
+      "last_seen": "2026-12-10",
       "title": "TCS 2027"
     },
     "vehits-2027": {
       "first_seen": "2026-12-04",
-      "last_seen": "2026-12-07",
+      "last_seen": "2026-12-10",
       "title": "VEHITS 2027"
     },
     "visapp-2027": {
@@ -767,7 +767,7 @@
     },
     "vldb-2027": {
       "first_seen": "2026-11-11",
-      "last_seen": "2026-12-07",
+      "last_seen": "2026-12-10",
       "title": "VLDB 2027"
     },
     "vuir-2026": {
@@ -781,5 +781,5 @@
       "title": "WSCG 2027"
     }
   },
-  "last_run": "2026-12-07T18:27:43+00:00"
+  "last_run": "2026-12-10T21:57:55+00:00"
 }
